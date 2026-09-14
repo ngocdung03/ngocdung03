@@ -127,6 +127,33 @@ Cox proportional hazards is interpretable and hard to beat — when the hazard r
 </tr>
 </table>
 
+### 🧪 [biomed-rag](https://github.com/ngocdung03/biomed-rag) — Biomedical RAG with Span-Level Citations &nbsp;·&nbsp; ⭐ open source
+> *Evidence-grounded question answering over PubMedQA, with retrieval, citation resolution and abstention reported as separate numbers*
+
+An answer that cites a source is not the same as an answer the source supports. **This system attaches to every answer sentence a passage id and a character range that resolves to a real span of the retrieved abstract**, then measures each failure mode on its own instead of behind one aggregate score.
+
+- **15,970-document corpus** built so abstention is measurable — for 30 held-out questions the gold documents are excluded from the index, so the evidence genuinely is absent
+- **Three arms over identical questions** — closed book, BM25, and dense retrieval (S-PubMedBert → FAISS) — so any gain is attributable to retrieval rather than to the generator
+- **Dense recall@5 97.2% against 93.9% for BM25** across 970 scored questions; decision accuracy rises from 10.0% closed book to 50.0% with retrieval
+- **Citation spans machine-resolved for 62.5%** of BM25 answer sentences — resolution is checkable, whether the span *supports* the sentence needs human labels, and that distinction is kept explicit
+- **Abstention is the weak result and is reported as one** — 20.0% BM25 / 13.3% dense on the unanswerable set. Calibrating it is the next piece of work
+- **Mistral-7B-Instruct-v0.2 under 4-bit NF4**, served behind a single interface so the backend can be exchanged
+
+`PyTorch` `Hugging Face Transformers` `FAISS` `BM25` `RAG` `Citation Evaluation` `Quantized Inference`
+
+### 🧬 CHORALE — Cross-Vendor Liver Fibrosis Staging *(MICCAI 2026 CARE-Liver challenge)*
+> *3D multi-parametric MRI staging and segmentation that has to survive a scanner vendor it never saw*
+
+Cross-vendor domain shift is where medical imaging models quietly stop working. **CHORALE was evaluated by the challenge organisers on splits for which I never held labels.**
+
+- **Held-out unseen-vendor AUC 0.8334** for cirrhosis detection; liver segmentation **Dice 0.9332 in-domain / 0.9409 unseen vendor**
+- Full pipeline over T1, T2, DWI and GED1–4: **nnU-Net v2 segmentation, ShaSpec shared-specific fusion** for missing modalities, fine-tuned **SAM-Med3D**, radiomics-GBM ensemble, ordinal staging heads, Optuna search
+- **Leave-one-vendor-out generalization study**, including documented negative results for domain-adversarial training, style alignment and mutual learning
+- Delivered as **GPU Docker containers** to the official leaderboard; 460 training / 280 test cases
+- Rebuilt from a pipeline that had scored 0.26 on the leaderboard against a local 0.92 — the repair was **leak-free seeded splits, mandatory run tagging, and versioned per-run metrics that are never overwritten**
+
+`PyTorch` `nnU-Net` `SAM-Med3D` `3D MRI` `Domain Generalization` `Docker`
+
 ### 🎯 [CanAttend](https://github.com/ngocdung03/CanAttend) — Attention-Based Multi-Task Cancer Risk & Survival
 > *PyTorch attention model for multi-task survival analysis across cancer types*
 
