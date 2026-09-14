@@ -24,9 +24,15 @@ Date: 2026-09-09. Scope: 5 user-numbered items. Working repos:
 1. **CLSA dementia work is labelled a research proposal only.** No implied model,
    metrics, or trained artefact anywhere in CV/profile/site. Rationale: no code
    exists on disk; claiming otherwise would be fabrication.
-2. **New LUNIT portfolio project = clinical RAG evaluation harness**, in
-   `/home/nguyen/App_lunit/`, peer to `App_aigen/`. Closes the LLM/RAG gap named
-   in `App_aigen/README.md` and matches LUNIT "Clinical Intelligence".
+2. **New LUNIT portfolio project = a shipped, measured biomedical RAG system**, in
+   `/home/nguyen/biomed-rag/` (solo, public), with `/home/nguyen/App_lunit/` holding the
+   application material. Revised 2026-09-11: the original decision named an evaluation
+   harness inside `App_lunit/project/clineval/`. That directory is retired. The posting asks
+   for a demonstrated track record of shipping working systems (`App_lunit/jd.txt:44`) as
+   well as for evaluation of faithfulness and citation quality (`:36`), so the project is
+   both — a working system that reports retrieval, citation, and abstention separately
+   against a BM25 baseline. Closes the LLM/RAG gap named in `App_aigen/README.md` and
+   matches LUNIT "Clinical Intelligence".
 
 ## Work items
 
