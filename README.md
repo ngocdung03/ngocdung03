@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=1000&color=D64545&center=true&vCenter=true&width=820&height=80&lines=Ngoc-Dung+Nguyen;AI+%2F+Machine+Learning+Researcher;Deep+Survival+Analysis+%7C+Clinical+Risk+Prediction;Medical+Foundation+Models+%7C+LLM+%2F+RAG)](https://ngocdung03.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=1000&color=D64545&center=true&vCenter=true&width=820&height=80&lines=Ngoc-Dung+Nguyen;AI+Researcher+%E2%80%94+Clinical+AI;Longitudinal+Cohorts+%7C+Survival+Analysis;Medical+Imaging+%7C+External+Validation)](https://ngocdung03.github.io)
 
 <br/>
 
@@ -8,7 +8,7 @@
 <a href="mailto:ngocdungnguyen.hmu@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/ngoc-dung-nguyen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="#-selected-publications"><img src="https://img.shields.io/badge/Publications-5-8B1A1A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Publications"></a>
-<img src="https://img.shields.io/badge/Seoul-South_Korea-4A5568?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Seoul, South Korea">
+<img src="https://img.shields.io/badge/Seongnam-South_Korea-4A5568?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Seongnam, South Korea">
 
 <br/><br/>
 
@@ -21,8 +21,8 @@
 
 <div align="center">
 
-### 🧬 &nbsp; Deep Survival Analysis for Cancer Prevention &nbsp; 🧬
-**Peer-reviewed neural-network survival analysis** — *Cancers*, 2023 &nbsp;|&nbsp; **4 years** modelling large prospective cohorts
+### 🧬 &nbsp; Clinical Prediction from Cohort and Imaging Data &nbsp; 🧬
+**Peer-reviewed survival analysis** — *Cancers*, 2023 · *CEBP*, 2021 &nbsp;|&nbsp; **more than six years** of modelling longitudinal cohort and medical imaging data
 
 </div>
 
@@ -30,13 +30,13 @@
 
 ## ◈ About
 
-I am an **AI/ML researcher** in **Seoul, South Korea**, building deep-learning models that predict cancer risk from large-scale prospective cohort data — end to end, from the data pipeline through training and evaluation.
+I am an **AI researcher in clinical AI** based in **Seongnam, South Korea**. Trained in public health and epidemiology, I have spent more than six years building and validating predictive models on longitudinal cohort and medical imaging data. I currently work at Mediage as a participating researcher on a government-funded R&D project on dementia risk prediction, carried out jointly with a university hospital.
 
-My path into machine learning came **through medicine rather than around it**. I trained in public health at Hanoi Medical University, then took an MSc at the National Cancer Center Graduate School of Cancer Science & Policy, where I spent two years applying survival analysis to prospective epidemiological cohorts. A later MSc in Financial Engineering added the stochastic-process and quantitative-modelling side.
+My path into machine learning came **through medicine rather than around it**. I trained in public health at Hanoi Medical University, then took an MSc at the National Cancer Center Graduate School of Cancer Science & Policy, where I spent two years applying survival analysis to prospective epidemiological cohorts. A later MSc in Financial Engineering added time-series modelling on noisy, non-stationary data: hidden Markov models, LSTM forecasting, and walk-forward validation with purging and embargo periods.
 
-The combination I care about is a practical one: **deep-learning engineering with a real understanding of the clinical outcome being modelled.** Most of my work is about respecting the statistics of time-to-event data while still using modern architectures.
+The combination I care about is a practical one: **deep-learning engineering with a real understanding of the clinical outcome being modelled.** Most of my work is about respecting the statistics of time-to-event data, and the conditions a model meets outside its development data, while still using modern architectures.
 
-**Working toward:** **clinical intelligence** — medical foundation models and retrieval-augmented language systems applied to real clinical questions. The evaluation discipline that time-to-event modelling forces on you (calibration, censoring, what the metric actually measures) is exactly what generative clinical systems currently lack, and it transfers directly.
+**Working toward:** taking clinical models from development through external validation to peer-reviewed publication — on multi-centre longitudinal data, and across the scanners, cameras and sites a model meets after development. The evaluation discipline that time-to-event modelling forces on you (calibration, censoring, what the metric actually measures) applies equally to retrieval-augmented language systems for clinical questions.
 
 <br/>
 
@@ -50,6 +50,7 @@ The combination I care about is a practical one: **deep-learning engineering wit
 | Multi-task risk across cancer types | Reproducible R / Python analysis pipelines |
 | Attention mechanisms over patient features | Pre-specified statistical analysis plans |
 | Retrieval-augmented generation over documents | Multimodal imaging + metadata study design |
+| External validation under scanner-vendor and acquisition shift | Multi-parametric MRI, 3D segmentation, radiomics |
 
 </div>
 
@@ -58,6 +59,14 @@ The combination I care about is a practical one: **deep-learning engineering wit
 ## ◈ Selected Publications
 
 <table>
+<tr><td>
+
+**Choosing the Combination Operator and the Added Model from In-Distribution Data for Fundus Grading under Acquisition Shift**<br/>
+***Nguyen ND**, et al.*<br/>
+`ISBI 2027` · **under review** · [code](https://github.com/ngocdung03/id-complementarity)
+> **My role:** method design · all experiments · evaluation protocol · manuscript
+
+</td></tr>
 <tr><td>
 
 **🏅 A Study on Survival Analysis Methods Using Neural Networks to Prevent Cancers**<br/>
@@ -107,9 +116,29 @@ The combination I care about is a practical one: **deep-learning engineering wit
 
 ## ◈ Featured Research Code
 
-<table>
-<tr>
-<td colspan="2">
+### 🧬 CHORALE — Cross-Vendor Liver Fibrosis Staging *(MICCAI 2026 CARE-Liver challenge)*
+> *3D multi-parametric MRI staging and segmentation that has to survive a scanner vendor it never saw*
+
+Cross-vendor domain shift is where medical imaging models quietly stop working. **CHORALE was evaluated by the challenge organisers on splits for which I never held labels.**
+
+- **Held-out unseen-vendor AUC 0.8334** for cirrhosis detection; liver segmentation **Dice 0.9332 in-domain / 0.9409 unseen vendor**
+- Full pipeline over T1, T2, DWI and GED1–4: **nnU-Net v2 segmentation, ShaSpec shared-specific fusion** for missing modalities, radiomics-GBM ensemble, ordinal staging heads, Optuna search
+- **Leave-one-vendor-out generalization study**, including documented negative results for domain-adversarial training, style alignment and mutual learning
+- Delivered as **GPU Docker containers** to the official leaderboard; 460 training / 280 test cases
+- Rebuilt from a pipeline that had scored 0.26 on the leaderboard against a local 0.92 — the repair was **leak-free seeded splits, mandatory run tagging, and versioned per-run metrics that are never overwritten**
+
+`PyTorch` `nnU-Net` `3D MRI` `Domain Generalization` `Docker`
+
+### 🎯 [CanAttend](https://github.com/ngocdung03/CanAttend) — Attention-Based Multi-Task Cancer Risk & Survival
+> *Transformer model for multi-task survival analysis across 10 cancer types, designed as a clinical decision-support application*
+
+- **Multi-task learning** — predicts risk across **10 cancer types simultaneously**, sharing representation across related outcomes
+- Two prediction modes: **cancer development risk** on KCPS-II, and **post-diagnosis survival** on SEER
+- **5, 10 and 15-year horizons**, evaluated by **IPCW C-index** with competing events, against DeepSurv, DeepHit and Random Survival Forest baselines; best-in-panel discrimination for lung, prostate, liver and kidney cancer
+- **Attention analysis** surfaced biomarker interactions (creatinine clearance rate, lipid profile)
+- Interactive application with interpretable risk and survival trajectories — [canattend.streamlit.app](https://canattend.streamlit.app)
+
+`PyTorch` `Attention` `Multi-Task Learning` `IPCW C-Index` `Survival Analysis` `Streamlit`
 
 ### 🔬 [nDeep](https://github.com/ngocdung03/nDeep) &nbsp;—&nbsp; Deep Survival Analysis &nbsp;·&nbsp; ⭐ open source
 > *Neural network for time-to-event cancer-risk prediction on prospective cohort data*
@@ -122,48 +151,6 @@ Cox proportional hazards is interpretable and hard to beat — when the hazard r
 - Benchmarked against a **Cox PH baseline** on the same cohort and split, so any gain is attributable to the model rather than the preprocessing
 
 `PyTorch` `Survival Analysis` `Cox PH baseline` `Prospective Cohorts` `Python`
-
-</td>
-</tr>
-</table>
-
-### 🧪 [biomed-rag](https://github.com/ngocdung03/biomed-rag) — Biomedical RAG with Span-Level Citations &nbsp;·&nbsp; ⭐ open source
-> *Evidence-grounded question answering over PubMedQA, with retrieval, citation resolution and abstention reported as separate numbers*
-
-An answer that cites a source is not the same as an answer the source supports. **This system attaches to every answer sentence a passage id and a character range that resolves to a real span of the retrieved abstract**, then measures each failure mode on its own instead of behind one aggregate score.
-
-- **15,970-document corpus** built so abstention is measurable — for 30 held-out questions the gold documents are excluded from the index, so the evidence genuinely is absent
-- **Three arms over identical questions** — closed book, BM25, and dense retrieval (S-PubMedBert → FAISS) — so any gain is attributable to retrieval rather than to the generator
-- **Dense recall@5 97.2% against 93.9% for BM25** across 970 scored questions; decision accuracy rises from 10.0% closed book to 50.0% with retrieval
-- **Citation spans machine-resolved for 62.5%** of BM25 answer sentences — resolution is checkable, whether the span *supports* the sentence needs human labels, and that distinction is kept explicit
-- **Abstention is the weak result and is reported as one** — 20.0% BM25 / 13.3% dense on the unanswerable set. Calibrating it is the next piece of work
-- **Mistral-7B-Instruct-v0.2 under 4-bit NF4**, served behind a single interface so the backend can be exchanged
-
-`PyTorch` `Hugging Face Transformers` `FAISS` `BM25` `RAG` `Citation Evaluation` `Quantized Inference`
-
-### 🧬 CHORALE — Cross-Vendor Liver Fibrosis Staging *(MICCAI 2026 CARE-Liver challenge)*
-> *3D multi-parametric MRI staging and segmentation that has to survive a scanner vendor it never saw*
-
-Cross-vendor domain shift is where medical imaging models quietly stop working. **CHORALE was evaluated by the challenge organisers on splits for which I never held labels.**
-
-- **Held-out unseen-vendor AUC 0.8334** for cirrhosis detection; liver segmentation **Dice 0.9332 in-domain / 0.9409 unseen vendor**
-- Full pipeline over T1, T2, DWI and GED1–4: **nnU-Net v2 segmentation, ShaSpec shared-specific fusion** for missing modalities, fine-tuned **SAM-Med3D**, radiomics-GBM ensemble, ordinal staging heads, Optuna search
-- **Leave-one-vendor-out generalization study**, including documented negative results for domain-adversarial training, style alignment and mutual learning
-- Delivered as **GPU Docker containers** to the official leaderboard; 460 training / 280 test cases
-- Rebuilt from a pipeline that had scored 0.26 on the leaderboard against a local 0.92 — the repair was **leak-free seeded splits, mandatory run tagging, and versioned per-run metrics that are never overwritten**
-
-`PyTorch` `nnU-Net` `SAM-Med3D` `3D MRI` `Domain Generalization` `Docker`
-
-### 🎯 [CanAttend](https://github.com/ngocdung03/CanAttend) — Attention-Based Multi-Task Cancer Risk & Survival
-> *PyTorch attention model for multi-task survival analysis across cancer types*
-
-- **Multi-task learning** — predicts risk across **10 cancer types simultaneously**, sharing representation across related outcomes
-- **Attention mechanisms** over patient features, surfacing which covariates drive an individual prediction
-- Two prediction modes: **cancer development risk** for healthy individuals, and **survival probability** for diagnosed patients
-- **Multiple horizons** — 5, 10, and 15-year predictions, evaluated by **Concordance Index**
-- Trained on population-level health data
-
-`PyTorch` `Attention` `Multi-Task Learning` `C-Index` `Survival Analysis`
 
 ### 💬 [rag-chatbot-streamlit](https://github.com/aio25-mix002/rag-chatbot-streamlit) — Retrieval-Augmented Generation over PDFs *(team project)*
 > *Document question-answering with a locally served open-weights LLM — no hosted API in the loop*
@@ -182,10 +169,12 @@ Asked about a document it never saw in training, a language model can refuse or 
 
 ## ◈ Research in Progress
 
-### 🧠 Retinal Imaging and AI for Dementia Risk Prediction — *research proposal*
-> *Canadian Longitudinal Study on Aging (CLSA) Comprehensive Cohort · March 2026*
+### 🧠 Dementia Risk Prediction from Retinal and Carotid Imaging
+> *Mediage · government-funded R&D project with a university hospital · 2026 – present*
 
-A written research proposal — **no model has been trained and no results are reported.** It specifies a study design for predicting incident dementia from non-mydriatic colour fundus photography in the CLSA Comprehensive Cohort (n ≈ 30,000), with ICD-10-confirmed longitudinal outcomes.
+Participating researcher. I proposed the original research objectives and study design, which supported the company's funding application, and prepared the content of the data-access application to the **Canadian Longitudinal Study on Aging (CLSA)**: study objectives, requested variables, and the analysis plan for retinal imaging, carotid ultrasound and longitudinal cognitive measures. The project combines retinal and carotid imaging with clinical data from a longitudinal aging cohort, using survival models, causal inference and multimodal architectures that tolerate missing inputs. **No results are reported here.**
+
+The original study design, for incident dementia from non-mydriatic colour fundus photography in the CLSA Comprehensive Cohort (n ≈ 30,000, ICD-10-confirmed outcomes):
 
 - Three candidate pipelines specified and compared: **multimodal intermediate fusion** of image and clinical metadata, **machine-to-machine transfer** followed by risk prediction, and **segmentation-guided two-step prediction**
 - An **image-quality screening stage**, since population-cohort fundus photography is acquired at eleven sites without pharmacological dilation
@@ -193,6 +182,13 @@ A written research proposal — **no model has been trained and no results are r
 - Evaluation framework specified over discrimination and calibration, consistent with the time-to-event framing of incident dementia
 
 `Study Design` `Multimodal Deep Learning` `Retinal Imaging` `Neurodegeneration` `Cohort Data`
+
+### 👁️ [Fundus Grading under Acquisition Shift](https://github.com/ngocdung03/id-complementarity) — *ISBI 2027, under review*
+> *Choosing the combination operator and the added model from in-distribution data*
+
+The same problem as CHORALE — models that must hold across acquisition devices — applied to diabetic retinopathy grading. A fixed anchor model is combined with one added candidate at low weight; each candidate is chosen from its net correction of the anchor on in-distribution data, then scored on four out-of-distribution fundus collections (APTOS 2019, Messidor-2, DeepDRiD, IDRiD).
+
+`PyTorch` `Retinal Imaging` `Model Combination` `Out-of-Distribution Evaluation`
 
 ---
 
@@ -207,6 +203,10 @@ Cohort Epidemiology   →  analytic-cohort definition · exposure windows · con
                          proportional-hazards diagnostics · informative-missingness handling
 Classical ML          →  logistic regression · regularized GLMs · gradient boosting · feature selection
 Architectures         →  Transformers · CNNs · LSTMs / RNNs · multi-task networks
+Medical Imaging       →  multi-parametric MRI · 3D segmentation (nnU-Net) · radiomics
+                         missing-modality fusion · leave-one-vendor-out evaluation
+Time Series           →  hidden Markov models · LSTM forecasting
+                         walk-forward validation with purging and embargo
 LLM & Retrieval       →  retrieval-augmented generation · semantic chunking · vector stores
                          prompt templating · quantized local inference · conversational memory
 ```
@@ -220,8 +220,6 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 **Deep Learning** &nbsp;·&nbsp;
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 
 **ML & Statistics** &nbsp;·&nbsp;
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -229,6 +227,7 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![lifelines](https://img.shields.io/badge/lifelines-2C7A7B?style=flat-square&logoColor=white)
+![Optuna](https://img.shields.io/badge/Optuna-1F6F7A?style=flat-square&logoColor=white)
 
 **Languages** &nbsp;·&nbsp;
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -239,7 +238,6 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 **Platforms & Tooling** &nbsp;·&nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
@@ -255,6 +253,7 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 ![Biostatistics](https://img.shields.io/badge/Biostatistics-6B46C1?style=flat-square&logoColor=white)
 ![Clinical Cohorts](https://img.shields.io/badge/Clinical_Cohorts-2C5282?style=flat-square&logoColor=white)
 ![Medical Prognosis](https://img.shields.io/badge/Medical_Prognosis-2F855A?style=flat-square&logoColor=white)
+![Medical Imaging](https://img.shields.io/badge/Medical_Imaging-1F6F7A?style=flat-square&logoColor=white)
 
 </div>
 
@@ -264,7 +263,8 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 
 | Role | Period |
 |:---|:---|
-| **AI Researcher** · MoAdata | *Jan 2022 – present* |
+| **AI Researcher** · Mediage | *Sep 2026 – present* |
+| **AI Researcher** · MoAdata | *Jan 2022 – Aug 2026* |
 | **Public Health / Data Researcher** · National Cancer Center, South Korea | *May 2020 – Dec 2021* |
 | **Researcher** · Vietnam Institute of Applied Medicine | *Jun 2016 – Aug 2017* |
 | **Research Assistant** · National COPD Prevention Project, Bach Mai Hospital | *Jan – Jun 2016* |
@@ -313,8 +313,6 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 ---
 
 <div align="center">
-
-**Open to research roles in medical foundation models, clinical LLM and retrieval systems, clinical prediction, and deep survival modelling.**
 
 🌐 Full portfolio, publications, and CV → <a href="https://ngocdung03.github.io"><strong>ngocdung03.github.io</strong></a>
 
