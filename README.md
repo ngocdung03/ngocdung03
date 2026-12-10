@@ -232,13 +232,13 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 **Languages** &nbsp;·&nbsp;
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL (course level)](https://img.shields.io/badge/SQL_(course_level)-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![STATA](https://img.shields.io/badge/STATA-1A5F7A?style=flat-square&logoColor=white)
 
 **Platforms & Tooling** &nbsp;·&nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS (course level)](https://img.shields.io/badge/AWS_(course_level)-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **LLM & Retrieval** &nbsp;·&nbsp;
@@ -292,7 +292,7 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 <tr><td align="center">📈</td><td><b>Predictive Analytics Nanodegree</b> — Udacity</td></tr>
 <tr><td align="center">🧮</td><td><b>Mathematics for Machine Learning</b> — Imperial College London</td></tr>
 <tr><td align="center">🔬</td><td><b>Deep Learning with TensorFlow</b> — Codecademy</td></tr>
-<tr><td align="center">🐳</td><td><b>Docker &amp; Kubernetes</b> · <b>Advanced Statistical Methods in Python</b></td></tr>
+<tr><td align="center">🐳</td><td><b>Docker</b> · <b>Advanced Statistical Methods in Python</b></td></tr>
 <tr><td align="center">📝</td><td><b>Good Clinical Practice</b> · <b>Writing in the Sciences</b> — Stanford</td></tr>
 </table>
 
