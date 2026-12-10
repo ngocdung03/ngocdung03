@@ -158,12 +158,12 @@ Cox proportional hazards is interpretable and hard to beat — when the hazard r
 Asked about a document it never saw in training, a language model can refuse or invent. **Retrieval removes the choice** — the source passages go into the prompt, narrowing the model's task from recall to reading comprehension, and making every answer traceable to the chunks that produced it.
 
 - **Semantic chunking** at 95th-percentile embedding-similarity breakpoints, rather than fixed character windows that cut arguments in half
-- **Chroma** vector store with a Vietnamese bi-encoder — retrieval quality is the real bottleneck in RAG, so the encoder matches the corpus language
+- **Vector store** with a Vietnamese bi-encoder — retrieval quality is the real bottleneck in RAG, so the encoder matches the corpus language
 - **Vicuna-7B under 4-bit NF4 quantization**, fitting a 7B model onto consumer or Colab GPUs; full-precision path retained for larger cards
-- **LCEL pipeline** — retrieval, prompt, generation, and parsing composed as independently replaceable stages, with prompts versioned as files rather than buried in code
+- **Staged pipeline** — retrieval, prompt, generation, and parsing composed as independently replaceable stages, with prompts versioned as files rather than buried in code
 - Conversational memory over the recent turn window, so follow-up questions resolve against earlier context
 
-`LangChain` `Chroma` `Hugging Face Transformers` `Quantized Inference` `Streamlit` `RAG`
+`Hugging Face Transformers` `Quantized Inference` `Streamlit` `RAG`
 
 ---
 
@@ -240,13 +240,6 @@ LLM & Retrieval       →  retrieval-augmented generation · semantic chunking �
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS (course level)](https://img.shields.io/badge/AWS_(course_level)-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**LLM & Retrieval** &nbsp;·&nbsp;
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-4A5568?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-2C7A7B?style=flat-square&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Quantization](https://img.shields.io/badge/4--bit_Quantization-6B46C1?style=flat-square&logoColor=white)
 
 **Domain** &nbsp;·&nbsp;
 ![Cancer Epidemiology](https://img.shields.io/badge/Cancer_Epidemiology-8B1A1A?style=flat-square&logoColor=white)
